@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>Document</title>
+</head>
+<style>
+      *
+        {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav, ul
+        {
+            display: flex;
+            align-items: center;
+        }
+
+          nav
+        {
+           justify-content: space-between;
+           padding: 50px 100px;
+           font-size: 20px;
+           position: fixed;
+            width: 100%;
+           background: lightgrey;
+           transition: 1s;
+        }
+
+         ul
+        {
+            gap: 30px;
+        }
+
+        a
+        {
+            text-decoration: none;
+            color: black;
+        }
+        #menulist li
+        {
+            display: inline;
+        }
+
+        li
+        {
+            list-style-type: none;
+        }
+
+        .contant
+        {
+            padding-top: 150px;
+        }
+
+</style>
+<body onscroll="showcontent()">
+     <nav>
+      <div class="logo">
+        <h1>Logo</h1>
+      </div>
+      <ul id="menulist">
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Product</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+      </nav>
+      <div class="contant">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse ducimus doloribus dignissimos voluptatibus quas explicabo nihil et eius quibusdam incidunt, ipsam similique veritatis nostrum aliquid in unde illum eveniet nesciunt?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam vel totam iste voluptates repellat quae nesciunt molestiae non consequuntur officia veniam soluta reiciendis facere enim labore, modi, accusamus odit cum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium labore, quae repellat sunt esse possimus dolor nesciunt officiis aspernatur quibusdam. Quo officiis corporis tempore. Rem molestias ut deserunt laudantium officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, consectetur quae tempore quidem odio ea cum unde eveniet laudantium dolores, asperiores laboriosam, officiis voluptates eius maxime voluptatem quos ipsum aliquid?</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse ducimus doloribus dignissimos voluptatibus quas explicabo nihil et eius quibusdam incidunt, ipsam similique veritatis nostrum aliquid in unde illum eveniet nesciunt?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam vel totam iste voluptates repellat quae nesciunt molestiae non consequuntur officia veniam soluta reiciendis facere enim labore, modi, accusamus odit cum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium labore, quae repellat sunt esse possimus dolor nesciunt officiis aspernatur quibusdam. Quo officiis corporis tempore. Rem molestias ut deserunt laudantium officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, consectetur quae tempore quidem odio ea cum unde eveniet laudantium dolores, asperiores laboriosam, officiis voluptates eius maxime voluptatem quos ipsum aliquid?</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse ducimus doloribus dignissimos voluptatibus quas explicabo nihil et eius quibusdam incidunt, ipsam similique veritatis nostrum aliquid in unde illum eveniet nesciunt?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam vel totam iste voluptates repellat quae nesciunt molestiae non consequuntur officia veniam soluta reiciendis facere enim labore, modi, accusamus odit cum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium labore, quae repellat sunt esse possimus dolor nesciunt officiis aspernatur quibusdam. Quo officiis corporis tempore. Rem molestias ut deserunt laudantium officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, consectetur quae tempore quidem odio ea cum unde eveniet laudantium dolores, asperiores laboriosam, officiis voluptates eius maxime voluptatem quos ipsum aliquid?</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse ducimus doloribus dignissimos voluptatibus quas explicabo nihil et eius quibusdam incidunt, ipsam similique veritatis nostrum aliquid in unde illum eveniet nesciunt?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam vel totam iste voluptates repellat quae nesciunt molestiae non consequuntur officia veniam soluta reiciendis facere enim labore, modi, accusamus odit cum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium labore, quae repellat sunt esse possimus dolor nesciunt officiis aspernatur quibusdam. Quo officiis corporis tempore. Rem molestias ut deserunt laudantium officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, consectetur quae tempore quidem odio ea cum unde eveniet laudantium dolores, asperiores laboriosam, officiis voluptates eius maxime voluptatem quos ipsum aliquid?</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse ducimus doloribus dignissimos voluptatibus quas explicabo nihil et eius quibusdam incidunt, ipsam similique veritatis nostrum aliquid in unde illum eveniet nesciunt?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam vel totam iste voluptates repellat quae nesciunt molestiae non consequuntur officia veniam soluta reiciendis facere enim labore, modi, accusamus odit cum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium labore, quae repellat sunt esse possimus dolor nesciunt officiis aspernatur quibusdam. Quo officiis corporis tempore. Rem molestias ut deserunt laudantium officiis?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, consectetur quae tempore quidem odio ea cum unde eveniet laudantium dolores, asperiores laboriosam, officiis voluptates eius maxime voluptatem quos ipsum aliquid?</p>
+      </div>
+      </div>
+      </div>
+      </div>
+      </div>
+      <script>
+       
+
+           let header = $('nav')
+
+        function showcontent() {
+        if ($(window).scrollTop() > 300) {
+            $(header).css('padding','20px 50px');
+        } else {
+            $(header).css('padding','45px 50px');
+        }
+      }
+
+       $(window).on('scroll', showcontent);
+   
+   
+
+   
+      </script>
+</body>
+</html>

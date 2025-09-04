@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <form id="myForm" action="jay.html">
+    Name: <input type="text" id="j1" />  <br /><br />
+    Contact: <input type="text" id="j2" />
+    <p id="contact"></p>
+    Password: <input type="password" id="j3" /><br /><br />
+    <input type="submit" />
+  </form>
+
+  <script>
+    $(document).ready(function () {
+      $('#myForm').submit(function (e) {
+        var a = $('#j1').val();
+        var b = $('#j2').val();
+        var c = $('#j3').val();
+
+     
+        $('#contact').text('');
+
+        if (b.length !== 10) {
+          $('#contact').text('Number should be of 10 Digits ! Please enter valid number');
+          e.preventDefault();
+        } else if (isNaN(b)) {
+          alert('Only numbers are allowed ! Please enter valid Number');
+          e.preventDefault();
+        }
+       
+      });
+    });
+  </script>
+</body>
+</html>
